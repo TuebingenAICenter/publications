@@ -1,0 +1,23 @@
+{
+  "custom": {
+    "groups": [
+      "orvieto"
+    ]
+  },
+  "zotero": {
+    "abstractNote": "How should step sizes be scheduled across a finite training horizon? Cosine and warmup-stable-decay (WSD) schedules are widely adopted in large-scale pretraining, yet their effect on optimization also depends on parameter norms. Normalization can make parameter groups scale invariant, so that the loss depends only on their direction, while their norms still affect how fast the parameters rotate. In this work, we formulate schedule design directly in the space of rotational motion. Working within a geodesically convex spherical setting, we derive a last-iterate convergence guarantee for arbitrary rotational schedules that separates their overall scale from their distribution over time. We derive the unique schedule that minimizes this bound and prove that it approaches linear decay as the horizon grows. Empirically, our rotational interpretation and idealized spherical analysis provide useful predictions for LLM pretraining in practice, including schedule comparisons missed by existing analyses. Our analysis predicts schedule ordering across model scales for both vanilla (Adam, Muon) and Hyperball-style (AdamH, MuonH) optimizers (Wen et al., 2026). Our Hyperball experiments support the predicted strong performance of linear LR dec",
+    "archive": "arXiv",
+    "archiveLocation": "2611.29579",
+    "callNumber": "arXiv:2611.29579",
+    "extra": {
+      "Archive ID": "2611.29579",
+      "Citations@2026-12-01": "1",
+      "OpenAlex": "W7239418181",
+      "Repository": "arXiv",
+      "Scholar": "xkuLyHoAAAAJ:VOx2b1Wkg3QC",
+      "Venue": "arXiv preprint arXiv:2611.29579, 2026"
+    },
+    "itemType": "preprint",
+    "libraryCatalog": "arXiv"
+  }
+}
