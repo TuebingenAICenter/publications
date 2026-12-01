@@ -1,0 +1,23 @@
+{
+  "custom": {
+    "groups": [
+      "hennig"
+    ],
+    "mentions_ai_center": true
+  },
+  "zotero": {
+    "abstractNote": "Neural operators have emerged as a powerful tool for learning mappings between function spaces, particularly for solving parametric partial differential equations (PDEs). However, their deployment in high-stakes applications is hindered by a lack of reliable uncertainty quantification. We propose a framework for approximate Bayesian uncertainty quantification in neural operators. Our approach is based on the linearized Laplace approximation, which we adapt to the operator setting. We demonstrate that this method provides a computationally efficient and theoretically grounded way to quantify predictive uncertainty, while maintaining the resolution-agnostic property of the underlying neural operator. We evaluate our approach on several parametric PDE benchmarks, showing that it provides well-calibrated uncertainty estimates with minimal computational overhead.",
+    "archive": "arXiv",
+    "archiveLocation": "arXiv:2208.01565",
+    "extra": {
+      "Archive ID": "2208.01565",
+      "Citations@2026-06-01": "4",
+      "Citations@2026-12-01": "43",
+      "OpenAlex": "W4289785162",
+      "Publication Title": "Transactions on machine learning research",
+      "Scholar": "UeG5w08AAAAJ:2KloaMYe4IUC",
+      "Venue": "Transactions on Machine Learning Research (TMLR)"
+    },
+    "itemType": "preprint"
+  }
+}
