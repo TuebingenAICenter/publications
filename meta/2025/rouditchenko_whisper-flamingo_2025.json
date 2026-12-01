@@ -1,0 +1,22 @@
+{
+  "custom": {
+    "groups": [
+      "kuehne"
+    ]
+  },
+  "zotero": {
+    "abstractNote": "Our audio-visual Whisper-Flamingo outperforms audio-only Whisper on English speech recognition and En-X translation for 6 languages in noisy conditions.",
+    "archive": "arXiv",
+    "archiveLocation": "2406.10082",
+    "extra": {
+      "Citations@2026-06-01": "60",
+      "Citations@2026-12-01": "11",
+      "Code": "https://github.com/roudimit/whisper-flamingo",
+      "Conference Name": "Annual Conference of the International Speech Communication Association (INTERSPEECH)",
+      "Proceedings Title": "Annual Conference of the International Speech Communication Association (INTERSPEECH)",
+      "Scholar": "pxhCcH0AAAAJ:5Ul4iDaHHb8C",
+      "Venue": "IEEE Signal Processing Letters 32, 2144-2148, 2025"
+    },
+    "itemType": "journalArticle"
+  }
+}
