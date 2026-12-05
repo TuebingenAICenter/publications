@@ -6,12 +6,19 @@
     "mentions_ai_center": true
   },
   "zotero": {
-    "conferenceName": "ICCV",
+    "abstractNote": "Vision-language models (VLMs) are prone to object hallucinations, where they erroneously indicate the presence of certain objects in an image. Existing benchmarks quantify hallucinations using relatively small, labeled datasets. However, this approach is i) insufficient to assess hallucinations that arise in open-world settings, where VLMs are widely used, and ii) inadequate for detecting systematic errors in VLMs. We propose DASH (Detection and Assessment of Systematic Hallucinations), an automatic, large-scale pipeline designed to identify systematic hallucinations of VLMs on real-world images in an open-world setting. A key component is DASH-OPT for image-based retrieval, where we optimize over the 'natural image manifold' to generate images that mislead the VLM. The output of DASH consists of clusters of real and semantically similar images for which the VLM hallucinates an object. We apply DASH to PaliGemma and two LLaVA-NeXT models across 380 object classes and, in total, find more than 19k clusters with 950k images. We study the transfer of the identified systematic hallucinations to other VLMs and show that fine-tuning PaliGemma with the model-specific images obtained with DASH mitigates object hallucinations.",
+    "archive": "arXiv",
+    "archiveLocation": "2503.23573",
+    "conferenceName": "International Conference on Computer Vision (ICCV)",
     "extra": {
       "Citations@2026-06-01": "11",
-      "Scholar": "0ZAb3tsAAAAJ:2v_ZtQDX9iAC"
+      "Citations@2026-12-01": "19",
+      "OpenAlex": "W4417049779",
+      "Scholar": "0ZAb3tsAAAAJ:2v_ZtQDX9iAC",
+      "Venue": "2025 IEEE/CVF International Conference on Computer Vision (ICCV), 22748-22759, 2025"
     },
     "itemType": "conferencePaper",
+    "libraryCatalog": "arXiv",
     "notes": [
       {
         "note": "<p>num_citations: 2025-07-31 : 3</p>",
@@ -19,6 +26,6 @@
         "tags": null
       }
     ],
-    "proceedingsTitle": "IEEE/CVF International Conference on Computer Vision"
+    "proceedingsTitle": "International Conference on Computer Vision (ICCV)"
   }
 }
