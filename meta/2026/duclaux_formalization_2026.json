@@ -1,0 +1,19 @@
+{
+  "custom": {
+    "groups": [
+      "schoelkopf"
+    ]
+  },
+  "zotero": {
+    "abstractNote": "Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they have may determine whether they collude. Open-source game theory studies strategic interaction between agents with full mutual transparency, and offers a promising route to understanding these dynamics.",
+    "archive": "arXiv",
+    "archiveLocation": "2611.33193",
+    "extra": {
+      "Archive ID": "2611.33193",
+      "Repository": "arXiv",
+      "Scholar": "DZ-fHPgAAAAJ:XgeZLrDZAeYC",
+      "Venue": "arXiv preprint arXiv:2611.33193, 2026"
+    },
+    "itemType": "preprint"
+  }
+}
