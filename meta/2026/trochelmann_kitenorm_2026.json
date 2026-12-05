@@ -1,13 +1,23 @@
 {
   "custom": {
     "groups": [
-      "orvieto",
-      "liu"
+      "liu",
+      "orvieto"
     ]
   },
   "zotero": {
-    "conferenceName": "NeurIPS",
+    "abstractNote": "Post-LayerNorm Transformers have seen limited practical adoption due to enduring difficulties in scaling them to large depths. While prior research has focused on stabilising Post-LayerNorm by improving conditioning at initialisation, stability often deteriorates when models are trained with large learning rates, forcing additional compromises. In the decoder-only settings we study, existing Post-LayerNorm methods fail to outperform strong Pre-LayerNorm baselines. We propose KiteNorm, a post-norm training method designed to break this trend by constraining hidden-state variance. This approach is motivated by a bound on the LayerNorm Jacobian suggesting that variance growth contributes to gradient vanishing, alongside empirical evidence linking it to rank collapse. KiteNorm combines residual scaling and variance regularisation to maintain stability throughout training, supported by scalarised double-normalisation that provides separately learnable scales for the skip and residual branches. Across decoder-only Transformers up to 1.3B parameters, KiteNorm improves training stability and outperforms leading baselines at their optimal learning rates, with scaling laws favouring KiteNorm across depth, width, batch size, and training budget. Ablations show that each component is necessary for the full stability and performance gains.",
+    "archive": "arXiv",
+    "archiveLocation": "2611.12729",
+    "conferenceName": "Advances in Neural Information Processing Systems (NEURIPS)",
+    "extra": {
+      "Citations@2026-12-01": "2",
+      "OpenAlex": "W7225727480",
+      "Scholar": "73IbXtsAAAAJ:z_wVstp3MssC",
+      "Venue": "arXiv preprint arXiv:2611.12729, 2026"
+    },
     "itemType": "conferencePaper",
-    "proceedingsTitle": "Advances in Neural Information Processing Systems"
+    "libraryCatalog": "arXiv",
+    "proceedingsTitle": "Advances in Neural Information Processing Systems (NEURIPS)"
   }
 }
