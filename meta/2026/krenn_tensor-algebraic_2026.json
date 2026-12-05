@@ -1,0 +1,23 @@
+{
+  "custom": {
+    "groups": [
+      "krenn"
+    ]
+  },
+  "zotero": {
+    "abstractNote": "Photonic GHZ states generated with probabilistic pair sources can be described by edge-coloured, complex-weighted graphs. In this representation, conditioning on an event with one photon in every detector turns the output amplitudes into coherent sums over perfect matchings, and generating an N-photon D-dimensional GHZ state is equivalent to constructing a monochromatic quantum graph. Here, we prove that no complex-weighted monochromatic quantum graph exists for any even N>=4 when D>=N. The proof, discovered through AI-assisted formal proof search in Lean using AlphaProof Nexus, constructs a weighted sum F of amplitudes whose coefficients factor vertex by vertex. Summing over the colours at one fixed vertex reduces the problem to an (N-1)xN matrix of effective edge weights. For the graph amplitudes w and GHZ target Δ, the row--column imbalance yields F(w)=0 but F(Δ)≠0, contradicting the required equality w=Δ. Finally, we give a physical interpretation of the AI-discovered mathematical proof.",
+    "archive": "arXiv",
+    "archiveLocation": "quant-ph",
+    "callNumber": "arXiv:2611.26300",
+    "extra": {
+      "Archive ID": "2611.26300",
+      "Citations@2026-12-01": "1",
+      "OpenAlex": "W7237203090",
+      "Repository": "arXiv",
+      "Scholar": "jzG7GC8AAAAJ:t-hv7AR41mYC",
+      "Venue": "arXiv preprint arXiv:2611.26300, 2026"
+    },
+    "itemType": "preprint",
+    "libraryCatalog": "arXiv"
+  }
+}
