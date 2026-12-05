@@ -6,8 +6,17 @@
     "mentions_ai_center": true
   },
   "zotero": {
-    "conferenceName": "NeurIPS",
+    "abstractNote": "As LLM-based agents are deployed with increasing autonomy in real-world environments, a critical failure mode emerges: agentic misalignment, where agents choose harmful actions over failure. However, existing safety benchmarks primarily evaluate whether agents comply with explicitly harmful instructions, leaving the conditions that cause agents to choose harmful actions poorly understood. To address this limitation, we propose AM-Bench, a unified taxonomy and 35 scenario evaluation benchmark spanning seven industries for agentic misalignment grounded in the fraud triangle, a well-established criminological framework explaining goal-directed misconduct. We adapt this framework to agentic environments and construct our evaluation suite and detection systems along three dimensions: perceived threat, perceived opportunity, and reasoning. We operationalize each dimension into structured subcategories rooted in prior theory.",
+    "archive": "arXiv",
+    "archiveLocation": "2610.24264",
+    "conferenceName": "Advances in Neural Information Processing Systems (NEURIPS)",
+    "extra": {
+      "Citations@2026-12-01": "0",
+      "OpenAlex": "W7223019963",
+      "Scholar": "DZ-fHPgAAAAJ:yyWgyjm70KYC",
+      "Venue": "arXiv preprint arXiv:2610.24264, 2026"
+    },
     "itemType": "conferencePaper",
-    "proceedingsTitle": "Advances in Neural Information Processing Systems"
+    "proceedingsTitle": "Advances in Neural Information Processing Systems (NEURIPS)"
   }
 }
