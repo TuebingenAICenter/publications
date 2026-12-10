@@ -1,0 +1,20 @@
+{
+  "custom": {
+    "groups": [
+      "luxburg"
+    ]
+  },
+  "zotero": {
+    "abstractNote": "Local post-hoc explanation methods, such as LIME or SHAP, are widely used to interpret black-box machine learning models. Despite their popularity, it is often unclear when these explanations can be trusted. In this paper, we provide a theoretical framework to analyze the informativeness of local post-hoc explanations. We define informativeness through the lens of local faithfulness: an explanation is informative if it accurately reflects the behavior of the black-box model in a local neighborhood. We show that the informativeness of local explanations depends on the interaction between the local geometry of the black-box model and the choice of the neighborhood. Specifically, we derive conditions under which local explanations are guaranteed to be faithful and identify scenarios where they can be misleading. Our theoretical findings are supported by empirical experiments on synthetic and real-world datasets, demonstrating that our framework can effectively predict the reliability of local explanations.",
+    "archive": "arXiv",
+    "extra": {
+      "Archive ID": "2508.11441",
+      "Citations@2026-12-01": "3",
+      "Repository": "arXiv",
+      "Scholar": "mMifMdoAAAAJ:QD3KBmkZPeQC",
+      "Venue": "arXiv preprint arXiv:2508.11441, 2025",
+      "arXiv": "2508.11441"
+    },
+    "itemType": "preprint"
+  }
+}
